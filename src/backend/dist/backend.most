@@ -1,0 +1,27 @@
+// Version: 1.0.0
+type Class__416812726 = {#class11; #class12; #dropper};
+type CourseInterest__620050600 = {#jeeAdvanced; #jeeFoundation; #jeeMain};
+type Inquiry__159127206 =
+  {
+    class_ : Class__416812726;
+    courseInterest : CourseInterest__620050600;
+    email : Text;
+    fullName : Text;
+    id : Nat;
+    message : Text;
+    phone : Text;
+    submittedAt : Timestamp__910780707
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Timestamp__301639476 = Int;
+type Timestamp__910780707 = Timestamp__301639476;
+actor {
+  stable inquiries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Inquiry__159127206]];
+      var elementIndex : Nat__490723111
+    };
+  stable var nextInquiryId : Nat
+};

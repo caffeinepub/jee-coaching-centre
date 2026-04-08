@@ -1,0 +1,23 @@
+{
+  "overview": "A professional marketing website for a JEE coaching centre, featuring course listings, faculty profiles, student results, testimonials, and a contact inquiry form.",
+  "features": [
+    "Hero section with branding and CTA",
+    "Course cards for JEE Main, Advanced & Foundation",
+    "Faculty profiles with expertise",
+    "Student results & testimonials",
+    "Contact inquiry form stored in backend",
+    "Responsive design for mobile and desktop",
+    "Fixed navigation with section links",
+    "Footer with contact details"
+  ],
+  "category": "education",
+  "tags": [
+    "jee",
+    "coaching",
+    "education",
+    "india",
+    "marketing",
+    "landing-page"
+  ],
+  "last_updated": "2026-04-08T16:45:36.889Z"
+}

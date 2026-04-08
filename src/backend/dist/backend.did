@@ -1,0 +1,37 @@
+type Timestamp = int;
+type InquiryInput = 
+ record {
+   class: Class;
+   courseInterest: CourseInterest;
+   email: text;
+   fullName: text;
+   message: text;
+   phone: text;
+ };
+type Inquiry = 
+ record {
+   class: Class;
+   courseInterest: CourseInterest;
+   email: text;
+   fullName: text;
+   id: nat;
+   message: text;
+   phone: text;
+   submittedAt: Timestamp;
+ };
+type CourseInterest = 
+ variant {
+   jeeAdvanced;
+   jeeFoundation;
+   jeeMain;
+ };
+type Class = 
+ variant {
+   class11;
+   class12;
+   dropper;
+ };
+service : {
+  listInquiries: () -> (vec Inquiry) query;
+  submitInquiry: (input: InquiryInput) -> (Inquiry);
+}
